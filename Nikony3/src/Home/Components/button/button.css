@@ -1,0 +1,35 @@
+button{
+    background-color: orangered;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all 0.8s ease;
+    margin-right: 100px;
+}
+button:hover{
+    background-color: darkorange;
+    cursor: pointer;
+     
+}
+select{
+    
+    
+     border-radius: 10px;
+     border: none;
+     padding: 10px 20px;
+     font-family: 'Courier New', Courier, monospace;
+     transition: all 0.8s ease;
+     margin-top: 20px;
+     margin-bottom: 20px;
+     margin-left: auto;
+     margin-right: auto;
+     
+     cursor: pointer;
+
+}
+i{
+    cursor: pointer;
+    transition: all 0.8s ease;
+}

@@ -1,0 +1,383 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+   
+    min-width:100%;
+    margin: 0;
+    border-radius: 10px;
+     border: 2px solid orangered;
+
+
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: center;
+    min-width: 100%;
+   
+}
+
+
+nav a{
+    padding: 14px 16px;
+    text-decoration: none;
+    color: #333;
+    display: block;
+    text-align: center;
+    
+    transition: all 0.8s ease;
+}
+nav a:hover{
+    background-color: white;
+    color: orangered;
+   
+
+}
+nav a.sign-in-btn{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid orangered;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    width: 30%;
+    
+}
+.navbar-list select{
+   display: none;
+}
+.navbar-list  button{
+  
+
+}
+.navbar-list  .Redes2{
+   display: none;
+}
+.navbar-list select option{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border: 1px solid orangered;
+    border:1px solid orangered;
+    margin: 0;
+    padding: 0;
+    margin-left: 30px;
+}
+
+.navbar-list li a.sign-in-btn{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid orangered;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    width: 30%;
+}
+@media screen and (max-width:900px){
+    nav ul a{
+      display:none;
+      position:absolute;
+      background-color: white;
+      top: 50px;
+      left: 0;
+      width: 100%;
+    }
+    nav ul a.show{
+      display:block;
+    }
+  .navbar-list{
+       position:fixed;
+       top: 0;
+       right: 0;
+       z-index: 100;
+       width: 70%;
+       height: 100vh;
+       background-color: #222;
+       transform: translateX(100%);
+       transition: transform 0.3s ease-in-out;
+       display: block;
+       flex-direction: column;
+       gap: 0px;
+       padding: 80px 0 20px 0;
+       overflow-y: scroll;
+       padding: 10px;
+       
+         
+     
+    }
+    .navbar-list li a.show{
+  background-color: transparent;
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  top: 20px;
+  left: 20px;
+  width: 30%;
+  margin: 0 auto;
+  cursor: pointer;
+  margin-top: 20px;
+ 
+
+
+    
+      
+
+
+
+}
+.navbar-list li a.show:hover{
+    background-color: orangered;
+    color: white;
+}
+    
+   
+}
+@media screen and (max-width:500px){
+      nav ul a{
+        display: none;
+        position: absolute;
+        background-color: white;
+        top: 50px;
+        left: 0;
+        width: 100%;
+    
+      }
+      nav ul a.show{
+        display: block;
+
+      }
+      .navbar-list{
+        /* [OJO] Asegúrate de que tu `nav` o `header` padre tiene un color de fondo para que el menú no sea transparente. */
+        
+        /* Posicionamiento y Layout */
+        position:fixed;
+        top: 0;
+        right: 0;
+        z-index: 100; /* Asegura que el menú esté por encima de todo */
+
+        /* Dimensiones y Aspecto */
+        width: 70%; /* Por ejemplo, que ocupe el 70% de la pantalla */
+        height: 100vh; /* Que ocupe toda la altura */
+        background-color: #222; /* Fondo del menú (oscuro, por ejemplo) */
+        
+        /* Ocultamiento inicial (lo movemos 100% hacia la derecha) */
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out; 
+        display: block;
+        flex-direction: column;
+        gap: 0px;
+        padding: 80px 0 20px 0;
+        overflow-y: scroll;
+        padding: 10px;
+
+      
+        /* Animación de deslizamiento */
+
+        /* Ajustes de flexbox para apilar los ítems verticalmente */
+       
+        
+    
+              
+       
+
+
+      
+
+
+
+      }
+         .navbar-list.open{
+         transform:translateX(0);
+      }
+   
+   
+
+
+      
+      /* Estilo de los ítems de la lista (<li>) */
+.navbar-list li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+     
+    
+    
+}
+
+
+/* Estilo de los enlaces (<a>) */
+.navbar-list li a {
+   padding: 15px 25px;
+   display: block;       
+     
+}
+
+.navbar-list li a:hover {
+    background-color: orangered;
+    color: white;
+}
+
+.navbar-list.open{
+    transform:translateX(0);
+   
+
+}
+.navbar-list li{
+
+
+}
+.navbar-list li a.show{
+  background-color: transparent;
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  top: 20px;
+  left: 20px;
+  width: 30%;
+  margin: 0 auto;
+  cursor: pointer;
+  margin-top: 20px;
+ 
+
+
+    
+      
+
+
+
+}
+.navbar-list li a.show:hover{
+    background-color: orangered;
+    color: white;
+}
+.navbar-list li button{
+     margin-top: 20px;
+     margin-bottom: 20px;
+     margin-left: auto;
+     margin-right: auto;
+     border: 2px solid orangered;
+     border-radius: 10px;
+     transition: all 0.3s ease;
+     cursor: pointer;
+     position: relative;
+     width: 30%;
+     margin: 0 auto;
+     cursor: pointer;
+     margin-top: 20px;
+     margin-bottom: 20px;
+
+}
+
+.navbar-list li a.show:hover{
+  
+}
+.navbar-list li a.sign-in-btn{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 2px solid orangered;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  width: 30%;
+  margin: 0 auto;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-right:60px;
+         
+       
+}
+.navbar-list .Redes2{
+    display: flex;
+    margin-left:20px;
+    margin-right:20px;
+    gap: 10px;
+
+    
+}
+.navbar-list select{
+  display: block;
+  margin:0 auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  width: 30%;
+  margin: 0 auto;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+
+  
+
+ 
+ 
+}
+.navbar-list .Redes2{
+    display: flex;
+    margin-left:20px;
+    margin-right:20px;
+ 
+    
+
+    
+}
+.navbar-list .Redes2 a{
+    display:block;
+     margin-left: 20px;
+    border: 2px solid orangered;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    width: 20%;
+    margin: 0 auto;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+    padding: 10px;
+    width: 20%;
+    margin: 0 auto;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+    
+
+
+    
+    
+}
+}
+
+
+
+
+
+    
+
+
+

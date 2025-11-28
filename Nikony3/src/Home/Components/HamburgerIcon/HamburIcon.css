@@ -1,0 +1,66 @@
+.hamburger-icon{
+    display: none;
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index:10000;
+    position: fixed;
+
+    
+
+}
+.hamburger-icon:hover{
+    color: orangered;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+.hamburger-icon:focus{
+    outline: none;
+}
+.hamburger-icon span
+.hamburger-icon::before
+.hamburger-icon::after{
+    content: "";
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+.hamburger-icon :active{
+    opacity: 0;
+}
+.hamburger-icon:active::before{
+    transform: rotate(45deg);
+    transform:translateX(8px)
+
+}
+.hamburger-icon:active::after{
+    transform: rotate(-45deg);
+    transform:translateX(-8px)
+}
+.hamburger-icon:hover{
+    color: orangered;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+.hamburger-icon.active i{
+    color: orangered; 
+
+}
+
+
+@media screen and (max-width:500px){
+     .hamburger-icon{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color:orangered;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+     }
+     
+
+}

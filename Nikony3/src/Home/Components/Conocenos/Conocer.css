@@ -1,0 +1,66 @@
+.Conocenos{
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items: center;
+    min-width: 100%;
+    border: 1px solid orangered;
+
+ 
+
+}
+.Conocenos section{
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items: center;
+    width: 100%;
+    border:1px solid orangered;
+ 
+ 
+}
+.Conocenos section.Redes{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-width: 100%;
+
+ 
+  
+}
+.Conocenos section.Redes ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    list-style-type: none;
+   
+
+ 
+  
+}
+.Conocemos section.Redes ul li{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    
+}
+.Conocenos p{
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
